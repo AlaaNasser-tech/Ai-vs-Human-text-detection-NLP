@@ -5,7 +5,7 @@ NLP team project for detecting AI-generated vs. human-written text using 6 fine-
    AI-Generated vs. Human Text Detection (Project Flow)
 ============================================================
 
-`mermaid
+```mermaid
 flowchart TD
     A["1. Input: Raw Text & HC3 Dataset"] --> B["2. Cleaning & Question-Grouped Split"]
     B --> C["3. Tokenization & Embeddings"]
@@ -16,3 +16,4 @@ flowchart TD
     G --> H["8. Explainability (LIME / SHAP) & Quantization"]
     H --> I["9. FastAPI Backend & Gradio UI"]
     I --> J["10. Output: Human-Written vs. AI-Generated + Confidence Score (Real-Time)"]
+                                                                                                               ...

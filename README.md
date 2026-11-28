@@ -5,33 +5,15 @@ NLP team project for detecting AI-generated vs. human-written text using 6 fine-
 
 
 ```mermaid
-flowchart TD
-    subgraph Row1 [" "]
-        direction LR
-        A["1. Input Text & HC3"] --> B["2. Cleaning & Split"]
-    end
+flowchart LR
+    A["1. Input Text<br/>& HC3 Dataset"] --> B["2. Cleaning &<br/>Grouped Split"]
+    B --> C["3. Tokenization<br/>& Embeddings"]
+    C --> D["4. Baseline<br/>TF-IDF + LR"]
+    D --> E["5. Fine-Tune<br/>6 Transformers"]
 
-    subgraph Row2 [" "]
-        direction LR
-        C["3. Tokenization"] --> D["4. Baseline (TF-IDF)"]
-    end
-
-    subgraph Row3 [" "]
-        direction LR
-        E["5. 6 Transformers"] --> F["6. Compare Results"]
-    end
-
-    subgraph Row4 [" "]
-        direction LR
-        G["7. Best Model"] --> H["8. LIME/SHAP & Quantization"]
-    end
-
-    subgraph Row5 [" "]
-        direction LR
-        I["9. FastAPI & Gradio"] --> J["10. Real-Time Output"]
-    end
-
-    B --> C
-    D --> E
-    F --> G
-    H --> I
+    E --> F["6. Evaluate &<br/>Compare Models"]
+    F --> G["7. Select<br/>Best Model"]
+    G --> H["8. LIME/SHAP &<br/>Quantization"]
+    H --> I["9. FastAPI &<br/>Gradio UI"]
+    I --> J["10. Output:<br/>Human vs. AI"]
+```

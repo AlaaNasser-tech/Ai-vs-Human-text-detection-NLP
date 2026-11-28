@@ -1,20 +1,19 @@
 # Ai-vs-Human-text-detection-NLP
 NLP team project for detecting AI-generated vs. human-written text using 6 fine-tuned Hugging Face transformers (DistilBERT, RoBERTa, BERT, DeBERTa-v3, ELECTRA, MiniLM) compared against a TF-IDF baseline, with LIME/SHAP explainability, quantization, and a real-time FastAPI + Gradio app.
 
-=====================================================
-AI-Generated vs. Human Text Detection (Project Flow)
-=====================================================
+# AI-Generated vs. Human Text Detection (Project Flow)
+
 
 ```mermaid
-flowchart LR
+flowchart TD
     subgraph Row1 [" "]
         direction LR
         A["1. Input Text & HC3"] --> B["2. Cleaning & Split"]
     end
 
     subgraph Row2 [" "]
-        direction RL
-        D["4. Baseline (TF-IDF)"] <-- C["3. Tokenization"]
+        direction LR
+        C["3. Tokenization"] --> D["4. Baseline (TF-IDF)"]
     end
 
     subgraph Row3 [" "]
@@ -23,8 +22,8 @@ flowchart LR
     end
 
     subgraph Row4 [" "]
-        direction RL
-        H["8. LIME/SHAP & Quantization"] <-- G["7. Best Model"]
+        direction LR
+        G["7. Best Model"] --> H["8. LIME/SHAP & Quantization"]
     end
 
     subgraph Row5 [" "]

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,Best C,Validation F1-score,Training Time (s),Total Inference Time (s),Inference Time per Sample (ms),Model Size (MiB),Inference Device
+TF-IDF + Logistic Regression,0.994750656167979,1.0,0.9896373056994818,0.9947916666666666,1.0,0.9974424552429667,0.015416958999821873,0.03636302400000204,0.0954410078740211,0.4025764465332031,CPU

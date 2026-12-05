@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,Best Learning Rate,Validation F1-score,Training Time (s),Total Inference Time (s),Inference Time per Sample (ms),Model Size (MiB),Total Parameters,Inference Device,Inference Precision
+RoBERTa,1.0,1.0,1.0,1.0,5e-05,1.0,315.6736366890002,1.9572681155998908,5.137186655117824,478.90944385528564,124647170,Tesla T4 GPU,FP32

@@ -1,0 +1,24 @@
+{
+  "model": "DeBERTa-v3-small",
+  "best_lr": 5e-05,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "train_time_s": 97.62513995170593,
+  "inference_time_s": 5.648212909698486,
+  "inference_ms_per_text": 14.82470579973356,
+  "model_size_mb": 549.264307975769,
+  "total_parameters": 141896450,
+  "inference_device": "Tesla T4 (FP32)",
+  "confusion_matrix": [
+    [
+      188,
+      0
+    ],
+    [
+      0,
+      193
+    ]
+  ]
+}

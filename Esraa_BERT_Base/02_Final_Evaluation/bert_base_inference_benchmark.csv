@@ -1,0 +1,2 @@
+Model,Device,Test_Samples,Batch_Size,Benchmark_Runs,Warmup_Batches,Mean_Inference_Time_Seconds,Median_Inference_Time_Seconds,Inference_Time_Std_Seconds,Mean_Latency_Milliseconds_Per_Sample,Mean_Throughput_Samples_Per_Second,Model_Size_MB,Tokenizer_Size_MB,Total_Artifact_Size_MB,Total_Parameters
+BERT-base,cuda,381,32,5,3,8.578229522600031,8.648082864999651,0.3604418703265053,22.51503811706045,44.477940080797886,417.6758222579956,0.678868293762207,418.3546905517578,109483778

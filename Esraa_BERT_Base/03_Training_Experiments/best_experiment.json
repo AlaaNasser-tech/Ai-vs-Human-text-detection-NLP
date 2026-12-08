@@ -1,0 +1,9 @@
+{
+    "best_experiment": "bert_lr_2e-05",
+    "best_learning_rate": 2e-05,
+    "validation_accuracy": 1.0,
+    "validation_f1": 1.0,
+    "validation_loss": 0.0007611787877976894,
+    "best_epoch": 3.0,
+    "model_path": "/content/bert_base_experiments/bert_lr_2e-05/best_model"
+}

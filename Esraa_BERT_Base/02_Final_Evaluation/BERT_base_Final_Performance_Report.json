@@ -1,0 +1,187 @@
+{
+    "model_configuration": {
+        "Model": "BERT-base",
+        "Pretrained Model": "bert-base-uncased",
+        "Architecture": "BERT-base",
+        "Parameters": 109483778,
+        "Learning Rate": 2e-05,
+        "Epochs": 3,
+        "Maximum Sequence Length": 384,
+        "Random Seed": 42,
+        "Training Batch Size": 16,
+        "Evaluation Batch Size": 32,
+        "Weight Decay": 0.01,
+        "Warmup Ratio": 0.1
+    },
+    "test_performance": {
+        "Model": "BERT-base",
+        "Pretrained Model": "bert-base-uncased",
+        "Selected Learning Rate": 2e-05,
+        "Epochs": 3,
+        "Maximum Sequence Length": 384,
+        "Test Samples": 381,
+        "Accuracy": 0.9973753280839895,
+        "Precision": 0.9948453608247423,
+        "Recall": 1.0,
+        "F1-score": 0.9974160206718347,
+        "Test Loss": 0.0038234861567616463,
+        "Evaluation Time (seconds)": 8.585173721000046,
+        "Total Parameters": 109483778
+    },
+    "inference_benchmark": {
+        "Device": "cuda",
+        "Benchmark Runs": 5,
+        "Batch Size": 32,
+        "Warmup Batches": 3,
+        "Model Size (MB)": 417.6758222579956,
+        "Tokenizer Size (MB)": 0.678868293762207,
+        "Total Artifact Size (MB)": 418.3546905517578,
+        "Mean Inference Time (seconds)": 8.578229522600031,
+        "Median Inference Time (seconds)": 8.648082864999651,
+        "Inference Time Std (seconds)": 0.3604418703265053,
+        "Mean Latency (ms/sample)": 22.51503811706045,
+        "Mean Throughput (samples/second)": 44.477940080797886
+    },
+    "learning_rate_comparison": [
+        {
+            "Learning_Rate": 2e-05,
+            "Recorded_Epochs": 3,
+            "Best_Validation_F1": 1.0,
+            "Best_F1_Epoch": 3,
+            "Lowest_Validation_Loss": 0.0007611787877976,
+            "Lowest_Loss_Epoch": 3,
+            "Final_Training_Loss": 0.0018218428428683,
+            "Final_Validation_Accuracy": 1.0
+        },
+        {
+            "Learning_Rate": 5e-05,
+            "Recorded_Epochs": 3,
+            "Best_Validation_F1": 1.0,
+            "Best_F1_Epoch": 1,
+            "Lowest_Validation_Loss": 0.0002640451421029,
+            "Lowest_Loss_Epoch": 3,
+            "Final_Training_Loss": 0.0047814548015594,
+            "Final_Validation_Accuracy": 1.0
+        }
+    ],
+    "training_history": [
+        {
+            "learning_rate": 2e-05,
+            "epoch": 1.0,
+            "training_loss": 0.1678072095991254,
+            "validation_loss": 0.0103511689230799,
+            "accuracy": 0.9973821989528796,
+            "precision": 0.9948979591836736,
+            "recall": 1.0,
+            "f1": 0.9974424552429668
+        },
+        {
+            "learning_rate": 2e-05,
+            "epoch": 2.0,
+            "training_loss": 0.005134248307773,
+            "validation_loss": 0.0033336770720779,
+            "accuracy": 0.9973821989528796,
+            "precision": 0.9948979591836736,
+            "recall": 1.0,
+            "f1": 0.9974424552429668
+        },
+        {
+            "learning_rate": 2e-05,
+            "epoch": 3.0,
+            "training_loss": 0.0018218428428683,
+            "validation_loss": 0.0007611787877976,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 1.0,
+            "training_loss": 0.1275790446513408,
+            "validation_loss": 0.0027283248491585,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 2.0,
+            "training_loss": 0.0092531889677047,
+            "validation_loss": 0.0003855353279504,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 3.0,
+            "training_loss": 0.0047814548015594,
+            "validation_loss": 0.0002640451421029,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        }
+    ],
+    "confusion_matrix": [
+        {
+            "Unnamed: 0": "Human-written",
+            "Human-written": 187,
+            "AI-generated": 1
+        },
+        {
+            "Unnamed: 0": "AI-generated",
+            "Human-written": 0,
+            "AI-generated": 193
+        }
+    ],
+    "classification_report": [
+        {
+            "Unnamed: 0": "Human-written",
+            "precision": 1.0,
+            "recall": 0.9946808510638298,
+            "f1-score": 0.9973333333333332,
+            "support": 188.0
+        },
+        {
+            "Unnamed: 0": "AI-generated",
+            "precision": 0.9948453608247424,
+            "recall": 1.0,
+            "f1-score": 0.9974160206718348,
+            "support": 193.0
+        },
+        {
+            "Unnamed: 0": "accuracy",
+            "precision": 0.9973753280839897,
+            "recall": 0.9973753280839897,
+            "f1-score": 0.9973753280839897,
+            "support": 0.9973753280839897
+        },
+        {
+            "Unnamed: 0": "macro avg",
+            "precision": 0.9974226804123713,
+            "recall": 0.9973404255319148,
+            "f1-score": 0.997374677002584,
+            "support": 381.0
+        },
+        {
+            "Unnamed: 0": "weighted avg",
+            "precision": 0.99738885732067,
+            "recall": 0.9973753280839897,
+            "f1-score": 0.9973752195704216,
+            "support": 381.0
+        }
+    ],
+    "available_training_curves": [
+        "bert_base_training_loss.png",
+        "bert_base_validation_loss.png",
+        "bert_base_validation_accuracy.png",
+        "bert_base_validation_precision.png",
+        "bert_base_validation_recall.png",
+        "bert_base_validation_f1.png"
+    ],
+    "generated_at": "2026-12-07T20:52:48.501338"
+}

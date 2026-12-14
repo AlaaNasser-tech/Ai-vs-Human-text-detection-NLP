@@ -1,0 +1,2 @@
+Model,Learning Rate,Accuracy,Precision,Recall,F1,Test Loss,Training Time (s),Inference Time (s),Inference (ms/sample),Model Size (MB)
+MiniLM,5e-05,1.0,1.0,1.0,1.0,0.009023522026836872,75.6917,0.9299948215484619,2.4409312901534435,127.96820831298828

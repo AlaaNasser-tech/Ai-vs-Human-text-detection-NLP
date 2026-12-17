@@ -1,0 +1,24 @@
+{
+    "Original MiniLM FP32": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1-score": 1.0,
+        "Mean Inference Time (s)": 156.17669958199986,
+        "Latency (ms/sample)": 409.9125973280836
+    },
+    "Quantized MiniLM INT8": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1-score": 1.0,
+        "Mean Inference Time (s)": 142.86422658339998,
+        "Latency (ms/sample)": 374.97172331601047
+    },
+    "Original Model Size (MB)": 128.47057914733887,
+    "Quantized Model Size (MB)": 260.9228467941284,
+    "Model Size Reduction (%)": -103.099299875409,
+    "Latency Improvement (%)": 8.523981512114243,
+    "Accuracy Difference (percentage points)": 0.0,
+    "F1 Difference (percentage points)": 0.0
+}

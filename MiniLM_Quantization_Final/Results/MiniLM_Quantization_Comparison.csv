@@ -1,0 +1,8 @@
+Metric,Original MiniLM (FP32),Quantized MiniLM (INT8)
+Accuracy,1.0,1.0
+Precision,1.0,1.0
+Recall,1.0,1.0
+F1-Score,1.0,1.0
+Mean Inference Time (s),156.17669958199986,142.86422658339998
+Latency (ms/sample),409.9125973280836,374.97172331601047
+Model Size (MB),128.47057914733887,260.9228467941284

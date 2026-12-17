@@ -12,7 +12,7 @@
 
 ## 1. Summary
 
-We fine-tuned `microsoft/deberta-v3-small` to classify a text as human-written (label 0) or AI-generated (label 1, ChatGPT) on the `medicine` subset of HC3. The best run (learning rate 5e-5) reached **100% on the test set** (381 texts, no errors), trained in about 97 seconds, and takes about 16 ms per text at inference. The model has 141.9 million parameters and its folder is 549.3 MiB.
+We fine-tuned `microsoft/deberta-v3-small` to classify a text as human-written (label 0) or AI-generated (label 1, ChatGPT) on the `medicine` subset of HC3. The best run (learning rate 5e-5) reached **100% on the test set** (381 texts, no errors), trained in about 97 seconds, and takes about 15 ms per text at inference. The model has 141.9 million parameters and its folder is 549.3 MiB.
 
 As explained in the DistilBERT document, the `medicine` subset is easy to separate, so a perfect score is consistent with the data and does not show a bug.
 
@@ -77,8 +77,8 @@ Two learning rates were compared with the same budget (3 epochs each). The best 
 
 | Learning rate | Val accuracy | Val F1 | Val loss | Training time |
 |---|---|---|---|---|
-| 2e-5 | 1.0000 | 1.0000 | 0.000241 | 101.6 s |
-| **5e-5** | 1.0000 | 1.0000 | **0.000183** | 96.8 s |
+| 2e-5 | 1.0000 | 1.0000 | 0.000241 | 104.2 s |
+| **5e-5** | 1.0000 | 1.0000 | **0.000198** | 97.6 s |
 
 Both reached the same validation F1, so the tie-break rule chose **5e-5**.
 
@@ -86,9 +86,9 @@ Training history of the best run (`history_deberta.csv`):
 
 | Epoch | Train loss | Val loss | Val accuracy | Val F1 |
 |---|---|---|---|---|
-| 1 | 0.192780 | 0.000674 | 1.0 | 1.0 |
-| 2 | 0.015128 | 0.000271 | 1.0 | 1.0 |
-| 3 | 0.002773 | 0.000183 | 1.0 | 1.0 |
+| 1 | 0.192762 | 0.000670 | 1.0 | 1.0 |
+| 2 | 0.017806 | 0.000311 | 1.0 | 1.0 |
+| 3 | 0.002178 | 0.000198 | 1.0 | 1.0 |
 
 ![Training curves](../results/deberta_training_curves.png)
 
@@ -117,8 +117,8 @@ Efficiency:
 
 | Measure | Value |
 |---|---|
-| Training time (best run) | 96.8 s |
-| Inference time (whole test set, 381 texts) | 5.95 s (15.63 ms per text) |
+| Training time (best run) | 97.6 s |
+| Inference time (whole test set, 381 texts) | 5.65 s (14.82 ms per text) |
 | Model size (model + tokenizer folder) | 549.3 MiB |
 | Total parameters | 141,896,450 |
 

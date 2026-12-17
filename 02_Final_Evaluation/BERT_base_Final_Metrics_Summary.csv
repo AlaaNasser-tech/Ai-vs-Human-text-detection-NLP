@@ -1,0 +1,38 @@
+Category,Metric,Value
+Model Configuration,Model,BERT-base
+Model Configuration,Pretrained Model,bert-base-uncased
+Model Configuration,Architecture,BERT-base
+Model Configuration,Parameters,109483778
+Model Configuration,Learning Rate,2e-05
+Model Configuration,Epochs,3
+Model Configuration,Maximum Sequence Length,384
+Model Configuration,Random Seed,42
+Model Configuration,Training Batch Size,16
+Model Configuration,Evaluation Batch Size,32
+Model Configuration,Weight Decay,0.01
+Model Configuration,Warmup Ratio,0.1
+Test Performance,Model,BERT-base
+Test Performance,Pretrained Model,bert-base-uncased
+Test Performance,Selected Learning Rate,2e-05
+Test Performance,Epochs,3
+Test Performance,Maximum Sequence Length,384
+Test Performance,Test Samples,381
+Test Performance,Accuracy,0.9973753280839895
+Test Performance,Precision,0.9948453608247423
+Test Performance,Recall,1.0
+Test Performance,F1-score,0.9974160206718347
+Test Performance,Test Loss,0.0038234861567616463
+Test Performance,Evaluation Time (seconds),8.585173721000046
+Test Performance,Total Parameters,109483778
+Inference Benchmark,Device,cuda
+Inference Benchmark,Benchmark Runs,5
+Inference Benchmark,Batch Size,32
+Inference Benchmark,Warmup Batches,3
+Inference Benchmark,Model Size (MB),417.6758222579956
+Inference Benchmark,Tokenizer Size (MB),0.678868293762207
+Inference Benchmark,Total Artifact Size (MB),418.3546905517578
+Inference Benchmark,Mean Inference Time (seconds),8.578229522600031
+Inference Benchmark,Median Inference Time (seconds),8.648082864999651
+Inference Benchmark,Inference Time Std (seconds),0.3604418703265053
+Inference Benchmark,Mean Latency (ms/sample),22.51503811706045
+Inference Benchmark,Mean Throughput (samples/second),44.477940080797886

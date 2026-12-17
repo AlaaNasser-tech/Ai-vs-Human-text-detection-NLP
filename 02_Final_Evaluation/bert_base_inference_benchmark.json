@@ -1,0 +1,17 @@
+{
+    "Model": "BERT-base",
+    "Device": "cuda",
+    "Test_Samples": 381,
+    "Batch_Size": 32,
+    "Benchmark_Runs": 5,
+    "Warmup_Batches": 3,
+    "Mean_Inference_Time_Seconds": 8.578229522600031,
+    "Median_Inference_Time_Seconds": 8.648082864999651,
+    "Inference_Time_Std_Seconds": 0.3604418703265053,
+    "Mean_Latency_Milliseconds_Per_Sample": 22.51503811706045,
+    "Mean_Throughput_Samples_Per_Second": 44.477940080797886,
+    "Model_Size_MB": 417.6758222579956,
+    "Tokenizer_Size_MB": 0.678868293762207,
+    "Total_Artifact_Size_MB": 418.3546905517578,
+    "Total_Parameters": 109483778
+}

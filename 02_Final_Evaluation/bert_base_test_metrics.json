@@ -1,0 +1,15 @@
+{
+    "Model": "BERT-base",
+    "Pretrained_Model": "bert-base-uncased",
+    "Selected_Learning_Rate": 2e-05,
+    "Epochs": 3,
+    "Max_Length": 384,
+    "Test_Samples": 381,
+    "Accuracy": 0.9973753280839895,
+    "Precision": 0.9948453608247423,
+    "Recall": 1.0,
+    "F1_Score": 0.9974160206718347,
+    "Test_Loss": 0.0038234861567616463,
+    "Evaluation_Time_Seconds": 8.585173721000046,
+    "Total_Parameters": 109483778
+}

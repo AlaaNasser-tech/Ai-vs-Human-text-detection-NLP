@@ -1,0 +1,3 @@
+Experiment,Learning Rate,Validation Accuracy,Validation Precision,Validation Recall,Validation F1,Validation Loss,Training Time (seconds),Best Epoch,Best Validation F1,Model Path
+bert_lr_2e-05,2e-05,1.0,1.0,1.0,1.0,0.0007611787877976894,163.36468811600025,3.0,1.0,/content/bert_base_experiments/bert_lr_2e-05/best_model
+bert_lr_5e-05,5e-05,1.0,1.0,1.0,1.0,0.0026813813019543886,192.77068084700022,1.0,1.0,/content/bert_base_experiments/bert_lr_5e-05/best_model

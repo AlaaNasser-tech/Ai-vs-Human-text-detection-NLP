@@ -1,0 +1,89 @@
+{
+    "model": "BERT-base",
+    "description": "Training and validation history extracted directly from the original Hugging Face Trainer logs.",
+    "epochs": 3,
+    "experiments": [
+        {
+            "learning_rate": 2e-05,
+            "epoch": 1.0,
+            "training_loss": 0.16780720959912548,
+            "validation_loss": 0.010351168923079967,
+            "accuracy": 0.9973821989528796,
+            "precision": 0.9948979591836735,
+            "recall": 1.0,
+            "f1": 0.9974424552429667
+        },
+        {
+            "learning_rate": 2e-05,
+            "epoch": 2.0,
+            "training_loss": 0.005134248307773045,
+            "validation_loss": 0.0033336770720779896,
+            "accuracy": 0.9973821989528796,
+            "precision": 0.9948979591836735,
+            "recall": 1.0,
+            "f1": 0.9974424552429667
+        },
+        {
+            "learning_rate": 2e-05,
+            "epoch": 3.0,
+            "training_loss": 0.0018218428428683961,
+            "validation_loss": 0.0007611787877976894,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 1.0,
+            "training_loss": 0.1275790446513408,
+            "validation_loss": 0.0027283248491585255,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 2.0,
+            "training_loss": 0.009253188967704773,
+            "validation_loss": 0.0003855353279504925,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        {
+            "learning_rate": 5e-05,
+            "epoch": 3.0,
+            "training_loss": 0.004781454801559448,
+            "validation_loss": 0.0002640451421029866,
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        }
+    ],
+    "learning_rate_comparison": [
+        {
+            "Learning_Rate": 2e-05,
+            "Recorded_Epochs": 3,
+            "Best_Validation_F1": 1.0,
+            "Best_F1_Epoch": 3,
+            "Lowest_Validation_Loss": 0.0007611787877976894,
+            "Lowest_Loss_Epoch": 3,
+            "Final_Training_Loss": 0.0018218428428683961,
+            "Final_Validation_Accuracy": 1.0
+        },
+        {
+            "Learning_Rate": 5e-05,
+            "Recorded_Epochs": 3,
+            "Best_Validation_F1": 1.0,
+            "Best_F1_Epoch": 1,
+            "Lowest_Validation_Loss": 0.0002640451421029866,
+            "Lowest_Loss_Epoch": 3,
+            "Final_Training_Loss": 0.004781454801559448,
+            "Final_Validation_Accuracy": 1.0
+        }
+    ]
+}

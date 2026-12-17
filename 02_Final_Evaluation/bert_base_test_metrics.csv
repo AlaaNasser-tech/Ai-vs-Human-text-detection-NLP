@@ -1,0 +1,2 @@
+Model,Pretrained_Model,Selected_Learning_Rate,Epochs,Max_Length,Test_Samples,Accuracy,Precision,Recall,F1_Score,Test_Loss,Evaluation_Time_Seconds,Total_Parameters
+BERT-base,bert-base-uncased,2e-05,3,384,381,0.9973753280839895,0.9948453608247423,1.0,0.9974160206718347,0.0038234861567616463,8.585173721000046,109483778

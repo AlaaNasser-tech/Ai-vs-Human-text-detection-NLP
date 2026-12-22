@@ -193,6 +193,10 @@ Ai-vs-Human-text-detection-NLP/
 # How to Run
 
 ### 1. Clone the repository & install dependencies
+
+.
+.
+
 ```bash
 git clone [https://github.com/AlaaNasser-tech/Ai-vs-Human-text-detection-NLP.git](https://github.com/AlaaNasser-tech/Ai-vs-Human-text-detection-NLP.git)
 cd Ai-vs-Human-text-detection-NLP

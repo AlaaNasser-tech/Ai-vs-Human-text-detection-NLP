@@ -212,6 +212,7 @@ python app/ui.py
 ---
 
 # License & Acknowledgments
+.
 
 - Dataset: [Hello-SimpleAI/HC3](https://huggingface.co/datasets/Hello-SimpleAI/HC3) (`medicine` subset).
 - Models & tokenizers powered by [Hugging Face Transformers](https://huggingface.co/docs/transformers).

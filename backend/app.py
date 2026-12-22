@@ -32,6 +32,27 @@ MODEL_REGISTRY = {
             os.path.join(BASE_DIR, "models", "distilbert"),
         ),
     },
+    "bert": {
+        "display_name": "BERT-base",
+        "path": os.getenv(
+            "BERT_MODEL_PATH",
+            os.path.join(BASE_DIR, "models", "BERT"),
+        ),
+    },
+    "deberta": {
+        "display_name": "DeBERTa",
+        "path": os.getenv(
+            "DEBERTA_MODEL_PATH",
+            os.path.join(BASE_DIR, "models", "deberta"),
+        ),
+    },
+    "minilm": {
+        "display_name": "MiniLM",
+        "path": os.getenv(
+            "MINILM_MODEL_PATH",
+            os.path.join(BASE_DIR, "models", "minilm"),
+        ),
+    },
 }
 
 DEFAULT_MODEL = "electra"
@@ -96,10 +117,15 @@ async def lifespan(app: FastAPI):
             print(f"[WARNING] Folder for '{key}' not found: {path} (skipped)")
             continue
 
-        tokenizer = load_tokenizer(path)
-        model = AutoModelForSequenceClassification.from_pretrained(path)
-        model.to(device)
-        model.eval()
+        # A broken model is skipped so the other models keep working
+        try:
+            tokenizer = load_tokenizer(path)
+            model = AutoModelForSequenceClassification.from_pretrained(path)
+            model.to(device)
+            model.eval()
+        except Exception as error:
+            print(f"[WARNING] Failed to load '{key}' (skipped): {error}")
+            continue
 
         loaded_models[key] = {"tokenizer": tokenizer, "model": model}
         print(f"{cfg['display_name']} loaded successfully on {device}")
@@ -121,7 +147,9 @@ app = FastAPI(
     title="AI vs Human Text Detection API",
     description=(
         "Predict whether a text is Human-written or AI-generated. "
-        "The user can choose which model to use (ELECTRA or DistilBERT)."
+        "The user can choose which model to use: "
+        + ", ".join(cfg["display_name"] for cfg in MODEL_REGISTRY.values())
+        + "."
     ),
     version="2.0.0",
     lifespan=lifespan,
@@ -140,7 +168,7 @@ class PredictionRequest(BaseModel):
     )
     model: Optional[str] = Field(
         default=DEFAULT_MODEL,
-        description="Model to use: 'electra' or 'distilbert'",
+        description="Model to use: " + ", ".join(MODEL_REGISTRY),
     )
 
 

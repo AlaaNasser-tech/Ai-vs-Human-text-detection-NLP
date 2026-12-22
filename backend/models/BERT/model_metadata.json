@@ -1,0 +1,78 @@
+{
+    "project": "AI vs Human Text Detection",
+    "model_name": "BERT-base",
+    "pretrained_checkpoint": "bert-base-uncased",
+    "model_architecture": "BertForSequenceClassification",
+    "num_labels": 2,
+    "id2label": {
+        "0": "Human-written",
+        "1": "AI-generated"
+    },
+    "label2id": {
+        "AI-generated": 1,
+        "Human-written": 0
+    },
+    "vocabulary_size": 30522,
+    "maximum_sequence_length": 384,
+    "total_parameters": 109483778,
+    "trainable_parameters": 109483778,
+    "selected_learning_rate": 2e-05,
+    "training_epochs": 3,
+    "training_batch_size": 16,
+    "evaluation_batch_size": 32,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "random_seed": 42,
+    "dataset": {
+        "name": "HC3 Medicine",
+        "train_samples": 1782,
+        "validation_samples": 382,
+        "test_samples": 381,
+        "total_samples": 2545,
+        "label_mapping": {
+            "0": "Human-written",
+            "1": "AI-generated"
+        }
+    },
+    "test_evaluation": {
+        "Model": "BERT-base",
+        "Pretrained_Model": "bert-base-uncased",
+        "Selected_Learning_Rate": 2e-05,
+        "Epochs": 3,
+        "Max_Length": 384,
+        "Test_Samples": 381,
+        "Accuracy": 0.9973753280839895,
+        "Precision": 0.9948453608247423,
+        "Recall": 1.0,
+        "F1_Score": 0.9974160206718347,
+        "Test_Loss": 0.0038234861567616463,
+        "Evaluation_Time_Seconds": 8.585173721000046,
+        "Total_Parameters": 109483778
+    },
+    "inference_benchmark": {
+        "Model": "BERT-base",
+        "Device": "cuda",
+        "Test_Samples": 381,
+        "Batch_Size": 32,
+        "Benchmark_Runs": 5,
+        "Warmup_Batches": 3,
+        "Mean_Inference_Time_Seconds": 8.578229522600031,
+        "Median_Inference_Time_Seconds": 8.648082864999651,
+        "Inference_Time_Std_Seconds": 0.3604418703265053,
+        "Mean_Latency_Milliseconds_Per_Sample": 22.51503811706045,
+        "Mean_Throughput_Samples_Per_Second": 44.477940080797886,
+        "Model_Size_MB": 417.6758222579956,
+        "Tokenizer_Size_MB": 0.678868293762207,
+        "Total_Artifact_Size_MB": 418.3546905517578,
+        "Total_Parameters": 109483778
+    },
+    "hyperparameter_selection": {
+        "best_experiment": "bert_lr_2e-05",
+        "best_learning_rate": 2e-05,
+        "validation_accuracy": 1.0,
+        "validation_f1": 1.0,
+        "validation_loss": 0.0007611787877976894,
+        "best_epoch": 3.0,
+        "model_path": "/content/bert_base_experiments/bert_lr_2e-05/best_model"
+    }
+}
